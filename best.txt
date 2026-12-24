@@ -40,6 +40,8 @@ https://tracker.augrains.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
 
+https://tracker.jdx3.org:443/announce
+
 https://tracker.kuroy.me:443/announce
 
 https://tracker.pmman.tech:443/announce
@@ -125,6 +127,8 @@ udp://tracker.edkj.club:6969/announce
 udp://tracker.evergarden.uk:1914/announce
 
 udp://tracker.fastpeer.top:6969/announce
+
+udp://tracker.gmi.gd:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
 
