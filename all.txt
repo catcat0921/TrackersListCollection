@@ -28,8 +28,6 @@ http://tr.nyacat.pw:80/announce
 
 http://tracker.23794.top:6969/announce
 
-http://tracker.bittor.pw:1337/announce
-
 http://tracker.dhitechnical.com:6969/announce
 
 http://tracker.dler.com:6969/announce
@@ -128,15 +126,11 @@ udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 udp://discover.curiousfacts.blog:6969/announce
 
-udp://edgev.duckdns.org:6969/announce
-
 udp://evan.im:6969/announce
 
 udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
-
-udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -155,8 +149,6 @@ udp://open.ftorrent.com:443/announce
 udp://open.stealth.si:80/announce
 
 udp://open.tracker.cl:1337/announce
-
-udp://open.tracker.ink:6969/announce
 
 udp://opentor.org:2710/announce
 
@@ -203,6 +195,8 @@ udp://tracker.bunk.im:6969/announce
 udp://tracker.cn.nyaa.net:6969/announce
 
 udp://tracker.corpscorp.online:80/announce
+
+udp://tracker.cyberia.is:6969/announce
 
 udp://tracker.dler.com:6969/announce
 
@@ -278,9 +272,9 @@ udp://tracker3.itzmx.com:6961/announce
 
 udp://tracker4.itzmx.com:2710/announce
 
-udp://whybother.torrentonline.cc:42069/announce
+udp://v2.iperson.xyz:6969/announce
 
-udp://www.2600.com:6969/announce
+udp://whybother.torrentonline.cc:42069/announce
 
 wss://tracker.openwebtorrent.com:443/announce
 
